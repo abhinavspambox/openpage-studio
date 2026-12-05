@@ -1,0 +1,13 @@
+{
+  "name": "openpage-studio",
+  "version": "1.0.0",
+  "description": "Free, open-source, local-first website builder with free AI helpers and static export.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node tests/run.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

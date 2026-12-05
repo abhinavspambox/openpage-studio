@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>OpenPage Studio — free, open-source website builder</title>
+  <meta name="description" content="Build, customize and export websites for free. Visual editor, free AI helpers, local storage, static export for GitHub Pages, Cloudflare Pages and Netlify. MIT licensed.">
+  <meta name="theme-color" content="#4f46e5">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M9 10h14M9 16h9M9 22h12' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles/app.css">
+  <!-- Lucide icons (ISC), vendored so the builder and exports work offline. -->
+  <script src="vendor/lucide.min.js"></script>
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand" aria-label="OpenPage Studio">
+        <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M9 10h14M9 16h9M9 22h12" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+        <span class="brand-name">OpenPage <b>Studio</b></span>
+      </div>
+      <div class="project">
+        <button id="btn-projects" class="btn btn-ghost" type="button" title="Your projects">
+          <i data-lucide="folder-open" class="ic"></i><span id="project-name">…</span><i data-lucide="chevron-down" class="ic"></i>
+        </button>
+        <button id="btn-rename" class="btn btn-icon" type="button" title="Rename project" aria-label="Rename project"><i data-lucide="pencil-line" class="ic"></i></button>
+        <span id="save-status" class="save-status" data-state="saved" title="Saved in this browser"></span>
+      </div>
+      <div class="tb-group">
+        <button id="btn-undo" class="btn btn-icon" type="button" title="Undo (Ctrl+Z)" aria-label="Undo" disabled><i data-lucide="undo-2" class="ic"></i></button>
+        <button id="btn-redo" class="btn btn-icon" type="button" title="Redo (Ctrl+Shift+Z)" aria-label="Redo" disabled><i data-lucide="redo-2" class="ic"></i></button>
+      </div>
+      <div id="devices" class="tb-group devices" role="group" aria-label="Preview size"></div>
+      <div class="spacer"></div>
+      <button id="btn-open" class="btn btn-ghost hide-sm" type="button" title="Open preview in a new tab"><i data-lucide="external-link" class="ic"></i><span>Preview</span></button>
+      <button id="btn-export" class="btn btn-primary" type="button"><i data-lucide="rocket" class="ic"></i><span>Export</span></button>
+    </header>
+
+    <aside id="sidebar" class="sidebar sheet" aria-label="Builder tools">
+      <nav id="tabs" class="tabs" role="tablist"></nav>
+      <div class="sheet-close only-mobile"><button class="btn btn-icon" type="button" aria-label="Close" onclick="document.getElementById('scrim').click()"><i data-lucide="x" class="ic"></i></button></div>
+      <div class="panels">
+        <section id="panel-add" class="panel" role="tabpanel"></section>
+        <section id="panel-layers" class="panel" role="tabpanel" hidden></section>
+        <section id="panel-theme" class="panel" role="tabpanel" hidden></section>
+        <section id="panel-ai" class="panel" role="tabpanel" hidden></section>
+        <section id="panel-check" class="panel" role="tabpanel" hidden></section>
+        <section id="panel-page" class="panel" role="tabpanel" hidden></section>
+      </div>
+    </aside>
+
+    <main class="canvas">
+      <div id="frame-wrap" class="frame-wrap">
+        <iframe id="preview" title="Website preview" sandbox="allow-scripts allow-popups"></iframe>
+      </div>
+    </main>
+
+    <aside id="inspector" class="inspector sheet" aria-label="Edit section">
+      <div id="inspector-body" class="inspector-body"></div>
+    </aside>
+
+    <nav id="mobile-tabs" class="mobile-bar" aria-label="Builder tools"></nav>
+    <div id="scrim" class="scrim" hidden></div>
+  </div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <noscript><p class="fatal">OpenPage Studio needs JavaScript.</p></noscript>
+</body>
+</html>
