@@ -1,6 +1,6 @@
 # OpenPage Studio
 
-[![Open the builder](https://img.shields.io/badge/Open_the_builder-live-c6ff3d?style=flat-square&logo=githubpages&logoColor=black)](https://abhinavspambox.github.io/projects/openpage-studio/app/) ![No build step](https://img.shields.io/badge/build_step-none-success?style=flat-square) ![Vanilla JS](https://img.shields.io/badge/JavaScript-ES_modules-F7DF1E?style=flat-square&logo=javascript&logoColor=black) [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
+[![Open the builder](https://img.shields.io/badge/Open_the_builder-live-c6ff3d?style=flat-square&logo=github&logoColor=black)](https://abhinavspambox.github.io/projects/openpage-studio/app/) ![No build step](https://img.shields.io/badge/build_step-none-success?style=flat-square) ![Vanilla JS](https://img.shields.io/badge/JavaScript-ES_modules-F7DF1E?style=flat-square&logo=javascript&logoColor=black) [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
 **A free, open-source website builder. No account, no paywall, no subscription, no lock-in.**
 
